@@ -1,18 +1,20 @@
-title: "Turning the Tide: Technology Solutions for Ocean Challenges"
+# Site settings
 
-description: >
-  Advancing Maritime Security,<br>Ocean Sustainability, and Economic Growth
+title: "APEC Roundtable: Effective Practices Against Counterfeit Medical Devices"
 
-baseurl: "/ocean-tech-workshop"
+description: "An APEC roundtable bringing together stakeholders to exchange effective practices, strengthen intellectual property enforcement, and address cross-border trade in counterfeit medical devices."
+
+baseurl: "/counterfeit-medical-devices-workshop"
+
 url: "https://usapecrise.github.io"
-
-markdown: kramdown
 
 logo: "/css/2016_style/img/icon-large.png"
 
-social: []
+# Build settings
 
-google_site_verification: googleXXXXXXXXXXXXXXXX.html
+markdown: kramdown
+
+permalink: pretty
 
 include:
   - _2016_pages
@@ -21,5 +23,3 @@ include:
 plugins:
   - jekyll-sitemap
   - jekyll-seo-tag
-
-permalink: pretty
